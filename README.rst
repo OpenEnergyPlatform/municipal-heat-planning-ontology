@@ -57,7 +57,8 @@ Scope
 =====
 The Municipal Heat Planning Ontology (MHPO) focuses on representing the conceptual and
 data structures required to describe municipal heat planning processes, datasets, and results.
-defines the core concepts and relationships required to represent municipal heat planning processes, datasets, and planning results in a machine-interpretable way. The ontology focuses on the semantic representation of entities that are typically involved in municipal heat planning studies and analyses.
+It defines the core concepts and relationships required to represent municipal heat planning processes, datasets, and planning results in a machine-interpretable way.
+The ontology focuses on the semantic representation of entities that are typically involved in municipal heat planning studies and analyses.
 
 MHPO covers planning entities such as municipalities, districts, and spatial planning
 areas, as well as the building stocks and spatial units that are commonly used to
